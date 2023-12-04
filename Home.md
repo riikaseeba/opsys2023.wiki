@@ -1,11 +1,16 @@
-# Welcome to the opsys2023 wiki!
+# Praktikum 11 Ülesanne 1:
 
-## Minu lemmikveebilehe IP-aadressid
+## 1. Minu lemmikveebilehe IP-aadressid
 * youtube.com - 193.40.5.39: <img width="212" alt="image" src="https://github.com/riikaseeba/opsys2023/assets/144622934/b0d77c89-9c41-460c-b8b6-d318320330dd">
 
 
-## vastava domeeni DNS- ja e-postiserver
+## 2. Vastava domeeni DNS- ja e-postiserver
 * MX (domeeni e-postiserver): <img width="234" alt="image" src="https://github.com/riikaseeba/opsys2023/assets/144622934/e4b31626-e211-43fa-aec8-4b521bebfbf7">
 * NS (domeeni nimeserver): <img width="252" alt="image" src="https://github.com/riikaseeba/opsys2023/assets/144622934/7adcedd2-9eac-49cf-91a0-acde438f0a6d">
+
+## 3. Ühe e-postiserveri IP-aadress.
+* <img width="180" alt="image" src="https://github.com/riikaseeba/opsys2023/assets/144622934/4a168c4a-461b-42bd-85ef-c4209dbb34b1">
+
+
 
 
