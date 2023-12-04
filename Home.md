@@ -16,4 +16,4 @@
 ## Ülesanne 3
 1. <img width="474" alt="image" src="https://github.com/riikaseeba/opsys2023/assets/144622934/3559f804-f346-43ea-8243-dd7911cf087e">
 2. <img width="467" alt="image" src="https://github.com/riikaseeba/opsys2023/assets/144622934/7bdadd64-e3a6-471f-b09f-d91497f66c30">
-> selgitus ül.3.2: 404 on hetke kood, mis teatab veebikasutajale, et soovitud leht pole saadaval.
+> selgitus ül.3.2: 404 on kood hetkelisest olukorrast, mis teatab veebikasutajale, et soovitud leht pole saadaval.
